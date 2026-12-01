@@ -31,9 +31,8 @@ Sub-questions:
 
 1. How does evaluation quality change as the bank grows from 1 to 20 nuggets (the
    coverage-saturation curve)?
-2. Do topics differ in where they saturate?
-3. Does choosing the size per topic beat simply using a smaller fixed size for all topics?
-4. How much grading cost does the adaptive bank save, and at what loss in quality?
+2. Does choosing the size per topic beat simply using a smaller fixed size for all topics?
+3. How much grading cost does the adaptive bank save, and at what loss in quality?
 
 ## 3. Data and Code
 
